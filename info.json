@@ -1,0 +1,13 @@
+{
+  "name": "mini-trains-bobs-electronics",
+  "version": "0.1.0",
+  "title": "Mini Trains + Bob's Electronics Compat",
+  "author": "Joco223",
+  "factorio_version": "2.0",
+  "dependencies": [
+    "base",
+    "bobelectronics",
+    "? Mini-Trains-Lead-the-Way",
+    "Mini_Trains"
+  ]
+}
